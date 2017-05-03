@@ -31,7 +31,7 @@ npm install
 - find the correct Group Name/Instance and click on it.
 - in the Tabs below, click on **Inbound** and **Edit** to add a new rule.
 - *Type* should be Custom TCP Rule, *port*: 3000, *Source*: Anywhere. 
-![Alt text](./1493229115821.png)
+![Alt text](https://christopherjamescurtin.com/demos/universal-react-redux-boilerplate/port-3000.png)
 - Make sure to click Save.
 - Now your app should now be accessible via your IP/URL with port 3000 (*you can find your IP/URL on Bitnami Dashboard*)
 
@@ -54,5 +54,5 @@ npm install
 	- can monitor a process via SSH with:  'pm2 monit'
 	- it's that easy! (they only offer a demo/very light weight dashboard. This is also a paid service)
 	- **Keymetrics Example:**
-	- ![Alt text](./1493775432219.png)
+	- ![Alt text](https://christopherjamescurtin.com/demos/universal-react-redux-boilerplate/keymetrics-example.png)
 
